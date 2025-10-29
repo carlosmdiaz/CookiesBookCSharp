@@ -7,7 +7,7 @@ cookiesRecipesApp.Run();
 
 public class CookiesRecipesApp
 {
-     private readonly IRecipesRepository _recipesRepository);
+     private readonly IRecipesRepository _recipesRepository;
      private readonly IRecipesUserInteraction _recipesUserInteraction;
 
      public CookiesRecipesApp(IRecipesRepository recipesRepository, IRecipesUserInteraction recipesUserInteraction)
